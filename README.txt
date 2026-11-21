@@ -1,6 +1,7 @@
 # 🎯 Sayı Tahmin Oyunu
 
 Kullanıcının bilgisayar tarafından rastgele tutulan bir sayıyı bulmaya çalıştığı, eğlenceli ve interaktif bir konsol oyunudur.
+İyi eğlenceler
 
 ## 🌟 Özellikler
 
